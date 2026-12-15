@@ -3,8 +3,8 @@ class Agentenv < Formula
 
   desc "Pick which Claude Code or Codex account runs, per folder or per shell"
   homepage "https://github.com/UseHandoff/agentenv"
-  url "https://registry.npmjs.org/@usehandoff/agentenv/-/agentenv-0.3.0.tgz"
-  sha256 "2d218b12bb01119eb698f7d20298897b591c8aec8db6d4ce97d3797276fc3436"
+  url "https://registry.npmjs.org/@usehandoff/agentenv/-/agentenv-0.3.1.tgz"
+  sha256 "e48d937d7bb4638fbdbd46d966dbef7e7a0d800bf4a4e48b56e681e6b041acf1"
   license "MIT"
 
   livecheck do
